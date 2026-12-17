@@ -1,2 +1,24 @@
-# OOP-Lab_4
-Object-Oriented Programming — Laboratory Works
+# Car Management System — Laboratory Work 4
+
+Продовження попередніх лабораторних робіт з ООП на предметній області автомобілів.
+
+## Нове у Lab 4
+- Статичний лічильник коректно створених автомобілів `Car.CreatedCount`.
+- Статична властивість `Car.FuelPricePerLiter` для спільної ціни пального.
+- Статичний метод `Car.EstimateFuelCost(double liters)`.
+- `Car.Parse(string)` та `Car.TryParse(string, out Car?)` для перетворення рядка на об'єкт.
+- `ToString()` формує рядок, сумісний з `Parse`/`TryParse`.
+- У меню додано пункт 6 для демонстрації static-методів.
+- У режимах додавання автомобіля додано створення з одного рядка.
+
+## Формат рядка
+`Назва;Марка;Рік;Об'єм;Потужність;Пробіг;Fuel;Дата;Колір;Страхування`
+
+Приклад: `M5;BMW;2022;4.4;625;50000;Petrol;15.03.2022;Чорний;true`
+
+Дата має формат `dd.MM.yyyy`; тип пального: `Petrol`, `Diesel`, `Hybrid`, `Electric` або `Gas`; страхування: `true/false`, `1/0` або `так/ні`.
+
+## Запуск
+```bash
+dotnet run
+```
